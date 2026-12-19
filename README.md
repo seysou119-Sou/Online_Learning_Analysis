@@ -1,118 +1,117 @@
 # Online Learning Student Performance Analysis
 
-## 1. Project Overview
+## 1. Project Title
 
-This project analyzes student performance in online learning using Python.
+**Online Learning Student Performance Analysis**
 
-The main purpose is to understand how study hours, internet access, and course selection relate to students' quiz scores.
+This project analyzes online learning data to understand student performance, study habits, course selection, and internet access.
 
-## 2. Project Objectives
+## 2. Demo Link
 
-- Analyze student quiz scores across different courses.
+- Git: [Online Learning Analysis](https://github.com/seysou119-Sou/Online_Learning_Analysis)
+
+## 3. Table of Contents
+
+- Business Understanding
+- Data Understanding
+- Screenshots of Visualizations/Results
+- Technologies
+- Setup
+- Approach
+- Status
+- Credits
+
+## 4. Business Understanding
+
+The purpose of this project is to analyze student performance in online learning and understand factors that may influence quiz scores.
+
+**Objectives:**
+
+- Compare average quiz scores between different courses.
 - Explore the relationship between study hours and quiz scores.
 - Compare student performance based on internet access.
-- Visualize data using Python charts.
+- Analyze student learning habits and satisfaction.
+- Find insights to better understand online learning performance.
 
-## 3. Dataset Information
+## 5. Data Understanding
 
-The dataset contains the following columns:
+The dataset contains information about students and their online learning performance.
 
-| Column | Description |
-|---|---|
-| Student_ID | Unique student identification |
-| Age | Student age |
-| Gender | Student gender |
-| Course | Learning course |
-| Study_Hours | Hours spent studying |
-| Internet_Access | Internet availability |
-| Quiz_Score | Student quiz score |
-| Satisfaction | Student satisfaction level |
+**Dataset Columns:**
 
-## 4. Research Questions
+- Student_ID
+- Age
+- Gender
+- Course
+- Study_Hours
+- Internet_Access
+- Quiz_Score
+- Satisfaction
 
-1. Which course has the highest average quiz score?
-2. Does study time relate to student quiz scores?
-3. Does internet access relate to student quiz scores?
+**Dataset Format:** CSV
 
-## 5. Tools and Technologies
+## 6. Screenshots of Visualizations/Results
+
+The following charts are created to analyze student performance.
+
+### 1. Average Quiz Score by Course
+
+![Average Quiz Score by Course](visualizations/course_scores.png)
+
+### 2. Study Hours vs Quiz Scores
+
+![Study Hours vs Quiz Scores](visualizations/study_hours_vs_scores.png)
+
+### 3. Internet Access vs Quiz Scores
+
+![Internet Access vs Quiz Scores](visualizations/internet_access_scores.png)
+
+## 7. Technologies
 
 - Python
 - Pandas
+- NumPy
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
+- Git
 - GitHub
 
-## 6. Data Analysis
+## 8. Setup
 
-### Question 1: Average Quiz Score by Course
+1. Install Python.
+2. Clone the GitHub repository.
+3. Install the required libraries.
+4. Open the project folder in Visual Studio Code.
+5. Open Jupyter Notebook.
+6. Run `notebooks/analysis.ipynb`.
 
-A bar chart is used to compare the average quiz scores across different courses.
-
-### Question 2: Study Hours vs Quiz Scores
-
-A scatter plot is used to explore the relationship between students' study hours and quiz scores.
-
-### Question 3: Internet Access vs Quiz Scores
-
-A box plot is used to compare quiz score distributions between students with and without internet access.
-
-## 7. Project Findings
-
-*To be completed after analyzing the actual dataset.*
-
-- Finding 1: [Insert the course with the highest average quiz score.]
-- Finding 2: [Describe the relationship between study hours and quiz scores.]
-- Finding 3: [Compare quiz scores between students with and without internet access.]
-
-## 8. Conclusion
-
-This project explores student performance in online learning through data analysis and visualization.
-
-The findings will help us better understand how course selection, study habits, and internet availability relate to student quiz performance.
-
-## 9. Project Structure
-
-```text
-Online_Learning_Analysis/
-│
-├── data/
-│   └── online_learning.csv
-│
-├── notebooks/
-│   └── analysis.ipynb
-│
-├── visualizations/
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
-## 10. How to Run the Project
-
-### Step 1: Clone the repository
+**Install libraries:**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+pip install pandas numpy matplotlib seaborn jupyter
 ```
 
-### Step 2: Install dependencies
+## 9. Approach
 
-```bash
-pip install -r requirements.txt
-```
+1. Collect online learning data.
+2. Load the dataset using Pandas.
+3. Clean and prepare the dataset.
+4. Explore student learning information.
+5. Analyze quiz scores by course.
+6. Explore the relationship between study hours and quiz scores.
+7. Compare quiz scores based on internet access.
+8. Create visualizations using Matplotlib and Seaborn.
+9. Summarize findings and conclusions.
 
-### Step 3: Open the project
+## 10. Status
 
-Open the project folder in Visual Studio Code.
+**Project Status: In Progress**
 
-### Step 4: Run Jupyter Notebook
+The dataset has been prepared, and the main research questions have been identified. Data analysis and visualization are currently being developed.
 
-Open:
+## 11. Credits
 
-```text
-notebooks/analysis.ipynb
-```
+**Created by:** Sey Sou
 
-Run the notebook cells to reproduce the analysis.
+**Project Type:** Beginner Data Analysis Portfolio Project  
