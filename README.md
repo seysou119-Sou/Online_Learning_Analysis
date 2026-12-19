@@ -56,15 +56,15 @@ The following charts are created to analyze student performance.
 
 ### 1. Average Quiz Score by Course
 
-![Average Quiz Score by Course](visualizations/course_scores.png)
+<!-- ![Average Quiz Score by Course](visualizations/course_scores.png) -->
 
 ### 2. Study Hours vs Quiz Scores
-
-![Study Hours vs Quiz Scores](visualizations/study_hours_vs_scores.png)
+<!-- 
+![Study Hours vs Quiz Scores](visualizations/study_hours_vs_scores.png) -->
 
 ### 3. Internet Access vs Quiz Scores
 
-![Internet Access vs Quiz Scores](visualizations/internet_access_scores.png)
+<!-- ![Internet Access vs Quiz Scores](visualizations/internet_access_scores.png) -->
 
 ## 7. Technologies
 
@@ -114,4 +114,3 @@ The dataset has been prepared, and the main research questions have been identif
 
 **Created by:** Sey Sou
 
-**Project Type:** Beginner Data Analysis Portfolio Project  
