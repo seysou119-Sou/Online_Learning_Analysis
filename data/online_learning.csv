@@ -1,0 +1,11 @@
+Student_ID,Age,Gender,Course,Study_Hours,Internet_Access,Quiz_Score,Satisfaction
+1,20,Male,Python,3,Yes,85,High
+2,22,Female,Java,2,Yes,90,High
+3,19,Male,C++,4,No,65,Medium
+4,21,Female,Python,5,Yes,95,High
+5,23,Male,Java,2,Yes,70,Medium
+6,20,Female,C++,3,No,75,Medium
+7,24,Male,Python,6,Yes,98,High
+8,19,Female,Java,1,Yes,60,Low
+9,22,Male,C++,4,Yes,80,High
+10,21,Female,Python,3,Yes,88,High
